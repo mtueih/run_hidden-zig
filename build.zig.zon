@@ -1,6 +1,6 @@
 .{
     .name = .run_hidden,
-    .version = "0.1.1",
+    .version = "0.1.2",
     .fingerprint = 0x8261d880d6223663,
     .minimum_zig_version = "0.17.0",
     .dependencies = .{},
