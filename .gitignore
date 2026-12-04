@@ -1,4 +1,4 @@
-
+# zig
 zig-cache/
 .zig-cache/
 zig-out/
@@ -6,4 +6,12 @@ build/
 build-*/
 docgen_tmp/
 .zbscanhelper.zig
+
+# ide
 .idea/
+
+# tests
+tests/args_record*.txt
+
+# serena
+.serena
