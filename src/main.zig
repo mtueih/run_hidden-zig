@@ -109,7 +109,7 @@ pub export fn wWinMainCRTStartup() callconv(.winapi) noreturn {
     var exitCode: win32.DWORD = 0;
 
 	// 编译期构建选项，是否等待目标进程退出。如果是，则等待。
-    if (build_options.wait) {
+    if (build_options.is_wait_mode) {
 	    // 等待目标进程退出。
         _ = win32.WaitForSingleObject(pi.hProcess, win32.INFINITE);
 
