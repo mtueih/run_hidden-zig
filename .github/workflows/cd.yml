@@ -34,7 +34,7 @@ jobs:
       - name: Package Artifacts
         shell: pwsh
         run: |
-          $zipName = "${{ github.event.repository.name }}-${{ github.ref_name }}"
+          $zipName = "run_hidden-${{ github.ref_name }}"
           Write-Host "Zip Name: $zipName"
           
           mkdir $zipName
